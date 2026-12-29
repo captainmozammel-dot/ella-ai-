@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-K3_3m_PP.js","assets/dist-BISranZd.js"])))=>i.map(i=>d[i]);
+import{n}from"./dist-BISranZd.js";import{t}from"./index-C91vF9lG.js";var e;{let n=e||={};n[n.Flush=0]=`Flush`,n[n.Add=1]=`Add`}var r=n(`TextToSpeech`,{web:()=>t(()=>import(`./web-K3_3m_PP.js`).then(n=>()=>new n.TextToSpeechWeb),__vite__mapDeps([0,1]))});`speechSynthesis`in window&&window.speechSynthesis;export{r as TextToSpeech};
