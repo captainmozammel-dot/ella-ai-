@@ -19,11 +19,11 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - uses: android-actions/setup-android@v3
+      - name: Install npm packages
+        run: npm install
 
-      - run: npm install
-
-      - run: npm run cap:sync
+      - name: Build web and sync Android
+        run: npm run cap:sync
 
       - name: Build debug APK
         working-directory: android
